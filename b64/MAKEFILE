@@ -1,0 +1,4 @@
+# Host test build:  make -f MAKEFILE test      DOS build: see BUILD.BAT
+test:
+	gcc -x c -std=c89 -pedantic -Wall -Wextra -O2 -o b64host B64.C
+	python3 TEST.PY
